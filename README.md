@@ -25,6 +25,17 @@ A full-stack cybersecurity application designed to assess suspicious URLs and pr
 **Tech Stack:** Python, FastAPI, React, TypeScript, SQLite
 
 🔒 Source Code: Private Repository
+### 
+<img width="1920" height="920" alt="ss1" src="https://github.com/user-attachments/assets/c822685b-9c8b-4198-b236-ddb292af3c75" />
+<img width="1920" height="971" alt="ss2" src="https://github.com/user-attachments/assets/42de4a6e-8c29-499d-9443-0215aec531e7" />
+<img width="745" height="840" alt="ss3" src="https://github.com/user-attachments/assets/51ff77c4-f135-47be-8862-54d8ed83bc82" />
+<img width="1920" height="968" alt="ss4" src="https://github.com/user-attachments/assets/339b0f24-f7a7-42a7-ae45-b968adf76e04" />
+APPLICATION PREVIEW
+
+
+
+
+
 
 ---
 
